@@ -17,6 +17,7 @@ public class ArticuloController {
     private final ArticuloService articuloService;
 
     @Autowired
+    //inyectamos el servicio que trabaja von la base de datos o puede trabajar en memoria
     public ArticuloController(ArticuloService articuloService) {
         this.articuloService = articuloService;
     }
